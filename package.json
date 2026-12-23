@@ -1,7 +1,6 @@
 {
   "name": "fp-monorepo",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "license": "MIT",
   "description": "fp workspace: results as literal ok-or-err data, built and composed by pure functions.",
